@@ -1,16 +1,29 @@
 ## Hi there 👋
 
-<!--
-**shourix/shourix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+It all started because I wanted a NicoNico video downloader.  
+Now somehow I'm an engineer. Life is weird.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Life Events (GitHub Edition)
+
+| Year | Event |
+|:---:|---|
+| 2015 | Created a GitHub account just to download NicoNico videos. Not exactly a noble origin story |
+| 2017 | Made a repo to dump school assignments. Zero contributions graph. A barren wasteland |
+| 2019 | Started career as a frontend engineer. Writing code is now my job somehow |
+| 2021 | Passed Java SE 8 Silver. Finally made peace with Java |
+| 2023 | Joined the family business. No excuses allowed |
+| 2026 | Building productivity tools daily with Claude. At this point, we're basically partners |
+
+---
+
+## Tools I Actually Use
+
+- JavaScript
+- HTML / CSS
+- Java
+- PHP
+- Python
