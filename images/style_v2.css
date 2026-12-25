@@ -1,0 +1,14 @@
+/* 図の共通配色（目に優しいグリーングレー） */
+.mindmap-node rect, .mindmap-node path, .mindmap-node .node-bkg { fill:#E6EDE8 !important; stroke:none !important; }
+.mindmap-node.main rect, .mindmap-node.main path, .mindmap-node.main .node-bkg { fill:#BFD2C6 !important; }
+.mindmap-node line { stroke:none !important; }
+.mindmap-node text, .mindmap-node span, .mindmap-node p, .mindmap-node div { fill:#3D4A44 !important; color:#3D4A44 !important; }
+.mindmap-node.section-root circle, .mindmap-node.section-root path { fill:#6F8F80 !important; }
+.mindmap-node.section-root text, .mindmap-node.section-root span, .mindmap-node.section-root p, .mindmap-node.section-root div { fill:#FFFFFF !important; color:#FFFFFF !important; }
+path.edge { stroke:#BFD2C6 !important; }
+.node:not(.mindmap-node) rect, .node:not(.mindmap-node) path { fill:#E6EDE8 !important; stroke:#8FAA9C !important; filter:none !important; }
+.node:not(.mindmap-node) .nodeLabel, .node:not(.mindmap-node) .nodeLabel p, .edgeLabel p, .edgeLabel span { color:#3D4A44 !important; }
+.edgeLabel, .edgeLabel p, .edgeLabel span, .labelBkg { background-color:#F8F7F3 !important; }
+.edgeLabel rect { fill:#F8F7F3 !important; opacity:1 !important; }
+.flowchart-link { stroke:#8FAA9C !important; }
+.marker, .marker path, .arrowMarkerPath { fill:#8FAA9C !important; stroke:#8FAA9C !important; }
