@@ -1,0 +1,14 @@
+flowchart TD
+    study["その他勉強<br/>パワエレ・回路"] --> tech["技術<br/>トランス<br/>リアクトル"]
+    kensa["検査<br/>品質データ<br/>不良の分析"] --> tech
+
+    tech --> fusion["Fusion（3D）<br/>モデル作成を<br/>自動化"]
+    tech --> fm["FileMaker<br/>社内の業務アプリ"]
+    tech --> hp["ホームページ<br/>会社サイト<br/>技術ブログ"]
+    tech --> yt["YouTube<br/>3Dの技術解説"]
+
+    fusion --> inside(["社内<br/>仕事を速く<br/>ミスを少なく"])
+    fm --> inside
+    hp --> outside(["社外<br/>会社と技術を<br/>知ってもらう"])
+    yt --> outside
+    outside --> recruit["採用<br/>一緒に働く<br/>仲間を増やす"]
